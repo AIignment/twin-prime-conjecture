@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/twin-prime-conjecture/pm-020-formalize|Formalize Twin Prime Conjecture in Lean 4]]
 
+### Unlocks
+
+- [[programs/twin-prime-conjecture/frt_0781e7881adb|Push the frontier: Twin Prime Conjecture]]
+
 <!-- agihome:end -->
 
 ## Notes

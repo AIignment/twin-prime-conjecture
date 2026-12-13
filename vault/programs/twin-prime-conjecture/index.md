@@ -26,6 +26,7 @@ Prove that there are infinitely many primes p such that p+2 is also prime.
 ## Steps
 
 - [[programs/twin-prime-conjecture/pm-020-formalize|Formalize Twin Prime Conjecture in Lean 4]] `verified` · w20
+- [[programs/twin-prime-conjecture/frt_0781e7881adb|Push the frontier: Twin Prime Conjecture]] `open` · w60
 - [[programs/twin-prime-conjecture/pm-020-frontier|Map barriers, subcases & attack frontier for Twin Prime Conjecture]] `verified` · w30
 
 <!-- agihome:end -->
