@@ -28,8 +28,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Twin Pr
 
 ### Unlocks
 
-- [[programs/twin-prime-conjecture/frt_0781e7881adb|Push the frontier: Twin Prime Conjecture]]
 - [[programs/twin-prime-conjecture/pm-020-frontier|Map barriers, subcases & attack frontier for Twin Prime Conjecture]]
+- [[programs/twin-prime-conjecture/frt_0781e7881adb|Push the frontier: Twin Prime Conjecture]]
 
 <!-- agihome:end -->
 
